@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">TaskMate</string>
+    <string name="total_tasks_format">%1$d Total</string>
+    <string name="pending_tasks_format">%1$d Belum</string>
+    <string name="completed_tasks_format">%1$d Selesai</string>
+    <string name="empty_tasks_message">Belum ada tugas.\nKlik + untuk menambah.</string>
+    <string name="delete_task_title">Hapus Tugas</string>
+    <string name="delete_task_message">Apakah Anda yakin ingin menghapus tugas ini?</string>
+    <string name="delete_confirm">Hapus</string>
+    <string name="cancel">Batal</string>
+    <string-array name="task_status">
+        <item>Belum Selesai</item>
+        <item>Selesai</item>
+    </string-array>
+</resources>

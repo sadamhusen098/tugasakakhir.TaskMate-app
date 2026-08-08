@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "29642827957",
+    "project_id": "taskmate-9f271",
+    "storage_bucket": "taskmate-9f271.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:29642827957:android:6a5770a6b83c727c3236fc",
+        "android_client_info": {
+          "package_name": "com.taskmate.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "29642827957-222ulu541kqpe45up11jtvsgghvj4eks.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.taskmate.app",
+            "certificate_hash": "3b4e6bcb3ef26b24c69443141068dce06643e0a5"
+          }
+        },
+        {
+          "client_id": "29642827957-kiiq47oefbs2i18i8iboqqln05vsns7p.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCBzWZNB6cuufmKj1pRvOYIoFhacVauBsY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "29642827957-kiiq47oefbs2i18i8iboqqln05vsns7p.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
